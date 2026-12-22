@@ -6,14 +6,14 @@
 | No. | システム名 | リソース名 | データの変数名 |
 |---|---|---|---|
 | 1 | 吉野家メニューシステム | /yoshinoya | menu |
-| 2 | スポーツクライミング日本代表システム | /climber | climbers |
-| 3 | 千葉県のクライミングジムシステム | /gym | gyms |
+| 2 | スポーツクライミング日本代表システム | /japanclimber | climber_list |
+| 3 | 千葉県のクライミングジムシステム | /chibagym | chibaclimbing_list |
 
 ## 共通仕様
 
 ### リソース名（3システムで統一）
 
-`〇〇` の部分に，各システムのリソース名（yoshinoya / climber / gym）が入る．
+`〇〇` の部分に，各システムのリソース名（yoshinoya / japanclimber / chibagym）が入る．
 `:number` は配列の番号（0から始まる）を表す．
 
 | 機能 | 表示・フォーム | 実際の処理 |
@@ -118,13 +118,13 @@ stateDiagram-v2
 ```mermaid
 stateDiagram-v2
   [*] --> list : ランディング
-  list : 一覧 /climber
-  detail : 詳細 /climber/番号
-  create : 新規登録 /climber/create
-  insert : 新規登録処理 post /climber
-  edit : 編集 /climber/edit/番号
-  update : 更新処理 post /climber/update/番号
-  delete : 削除処理 /climber/delete/番号
+  list : 一覧 /japanclimber
+  detail : 詳細 /japanclimber/番号
+  create : 新規登録 /japanclimber/create
+  insert : 新規登録処理 post /japanclimber
+  edit : 編集 /japanclimber/edit/番号
+  update : 更新処理 post /japanclimber/update/番号
+  delete : 削除処理 /japanclimber/delete/番号
 
   list --> detail : 選手名
   detail --> list : 一覧に戻る
@@ -166,13 +166,13 @@ stateDiagram-v2
 ```mermaid
 stateDiagram-v2
   [*] --> list : ランディング
-  list : 一覧 /gym
-  detail : 詳細 /gym/番号
-  create : 新規登録 /gym/create
-  insert : 新規登録処理 post /gym
-  edit : 編集 /gym/edit/番号
-  update : 更新処理 post /gym/update/番号
-  delete : 削除処理 /gym/delete/番号
+  list : 一覧 /chibagym
+  detail : 詳細 /chibagym/番号
+  create : 新規登録 /chibagym/create
+  insert : 新規登録処理 post /chibagym
+  edit : 編集 /chibagym/edit/番号
+  update : 更新処理 post /chibagym/update/番号
+  delete : 削除処理 /chibagym/delete/番号
 
   list --> detail : ジム名
   detail --> list : 一覧に戻る
