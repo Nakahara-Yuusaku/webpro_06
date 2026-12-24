@@ -36,10 +36,10 @@ app.get("/keiyo2/create", (req, res) => {
 });
 
 // 詳細
-app.get("/keiyo2/:number", (req, res) => {
+app.get("/yoshinoya/:number", (req, res) => {
   const number = req.params.number;
-  const detail = station2[ number ];
-  res.render('keiyo2_detail', { id: number, data: detail });
+  const detail = menu[ number ];
+  res.render('yoshinoya_detail', { id: number, data: detail });
 });
 
 // 新規登録の処理

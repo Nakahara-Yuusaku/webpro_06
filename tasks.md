@@ -21,8 +21,8 @@
   - [ ] リソース名ごとの機能の詳細
 ## 3. プログラムを作る＆動作確認を行う
 ### 吉野家メニューシステム
-- [ ] データ（menu）を作成する :computer:
-- [ ] 一覧表示（/yoshinoya, yoshinoya.ejs） :computer:
+- [x] データ（menu）を作成する :computer:
+- [x] 一覧表示（/yoshinoya, yoshinoya.ejs） :computer:
 - [ ] 詳細表示（/yoshinoya/:number, yoshinoya_detail.ejs） :computer:
 - [ ] 新規登録（yoshinoya_new.html, post /yoshinoya） :computer:
 - [ ] 編集（yoshinoya_edit.ejs, post /yoshinoya/update/:number） :computer:
