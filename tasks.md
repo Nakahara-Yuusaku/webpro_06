@@ -26,9 +26,9 @@
 - [x] 詳細表示（/yoshinoya/:number, yoshinoya_detail.ejs） :computer:
 - [x] 新規登録（yoshinoya_new.html, post /yoshinoya） :computer:
 - [x] 編集（yoshinoya_edit.ejs, post /yoshinoya/update/:number） :computer:
-- [ ] 削除（/yoshinoya/delete/:number） :computer:
-- [ ] 全機能の動作確認
-- [ ] GitHubに登録 
+- [x] 削除（/yoshinoya/delete/:number） :computer:
+- [x] 全機能の動作確認
+- [x] GitHubに登録 
 ### スポーツクライミング日本代表システム
 - [ ] データ（climber_list）を作成する :computer:
 - [ ] 一覧表示（/japanclimber, japanclimber.ejs） :computer:

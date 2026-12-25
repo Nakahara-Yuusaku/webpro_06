@@ -71,9 +71,9 @@ app.post("/yoshinoya/update/:number", (req, res) => {
 });
 
 // 削除
-app.get("/keiyo2/delete/:number", (req, res) => {
-  station2.splice( req.params.number, 1 );
-  res.redirect('/keiyo2');
+app.get("/yoshinoya/delete/:number", (req, res) => {
+  menu.splice( req.params.number, 1 );
+  res.redirect('/yoshinoya');
 });
 
 app.listen(8080, () => console.log("Example app listening on port 8080!"));
