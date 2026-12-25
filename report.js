@@ -54,21 +54,20 @@ app.post("/yoshinoya", (req, res) => {
 });
 
 // 編集フォーム
-app.get("/keiyo2/edit/:number", (req, res) => {
+app.get("/yoshinoya/edit/:number", (req, res) => {
   const number = req.params.number;
-  const detail = station2[ number ];
-  res.render('keiyo2_edit', { id: number, data: detail });
+  const detail = menu[ number ];
+  res.render('yoshinoya_edit', { id: number, data: detail });
 });
 
 // 更新の処理
-app.post("/keiyo2/update/:number", (req, res) => {
+app.post("/yoshinoya/update/:number", (req, res) => {
   const number = req.params.number;
-  station2[number].code = req.body.code;
-  station2[number].name = req.body.name;
-  station2[number].change = req.body.change;
-  station2[number].passengers = Number( req.body.passengers );
-  station2[number].distance = Number( req.body.distance );
-  res.redirect('/keiyo2');
+  menu[number].name = req.body.name;
+  menu[number].category = req.body.category;
+  menu[number].price = Number( req.body.price );
+  menu[number].limited = req.body.limited;
+  res.redirect('/yoshinoya');
 });
 
 // 削除
