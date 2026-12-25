@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>クライマー日本代表の新規登録</title>
+</head>
+<body>
+  <h2>クライマー日本代表の新規登録</h2>
+  <form action="/japanclimber" method="POST">
+
+    <label for="name">名前：</label>
+    <input type="text" name="name" id="name" required><br>
+
+    性別：
+    <input type="radio" name="category" id="men" value="男子" checked>
+    <label for="men">男子</label>
+    <input type="radio" name="category" id="women" value="女子" >
+    <label for="women">女子</label>
+    <br>
+    
+    種目:
+    <input type="radio" name="discipline" id="boulder" value="ボルダー" checked>
+    <label for="boulder">ボルダー</label>
+    <input type="radio" name="discipline" id="lead" value="リード" >
+    <label for="lead">リード</label>
+    <input type="radio" name="discipline" id="speed" value="スピード" >
+    <label for="speed">スピード</label>
+    <br>
+
+    <label for="hometown">出身地：</label>
+    <input type="text" name="hometown" id="hometown" required><br>
+
+    <input type="submit" value="登録">
+  </form>
+  <a href="/japanclimber">クライマー一覧に戻る</a>
+</body>
+</html>
