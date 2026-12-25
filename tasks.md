@@ -25,7 +25,7 @@
 - [x] 一覧表示（/yoshinoya, yoshinoya.ejs） :computer:
 - [x] 詳細表示（/yoshinoya/:number, yoshinoya_detail.ejs） :computer:
 - [x] 新規登録（yoshinoya_new.html, post /yoshinoya） :computer:
-- [ ] 編集（yoshinoya_edit.ejs, post /yoshinoya/update/:number） :computer:
+- [x] 編集（yoshinoya_edit.ejs, post /yoshinoya/update/:number） :computer:
 - [ ] 削除（/yoshinoya/delete/:number） :computer:
 - [ ] 全機能の動作確認
 - [ ] GitHubに登録 
