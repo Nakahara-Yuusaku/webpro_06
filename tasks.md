@@ -32,12 +32,12 @@
 ### スポーツクライミング日本代表システム
 - [x] データ（climber_list）を作成する :computer:
 - [x] 一覧表示（/japanclimber, japanclimber.ejs） :computer:
-- [ ] 詳細表示（/japanclimber/:number, japanclimber_detail.ejs） :computer:
-- [ ] 新規登録（japanclimber_new.html, post /japanclimber） :computer:
-- [ ] 編集（japanclimber_edit.ejs, post /japanclimber/update/:number） :computer:
-- [ ] 削除（/japanclimber/delete/:number） :computer:
-- [ ] 全機能の動作確認
-- [ ] GitHubに登録 
+- [x] 詳細表示（/japanclimber/:number, japanclimber_detail.ejs） :computer:
+- [x] 新規登録（japanclimber_new.html, post /japanclimber） :computer:
+- [x] 編集（japanclimber_edit.ejs, post /japanclimber/update/:number） :computer:
+- [x] 削除（/japanclimber/delete/:number） :computer:
+- [x] 全機能の動作確認
+- [x] GitHubに登録 
 ### 千葉県のクライミングジムシステム
 - [ ] データ（chibaclimbing_list）を作成する :computer:
 - [ ] 一覧表示（/chibagym, chibagym.ejs） :computer:
