@@ -143,9 +143,9 @@ app.post("/japanclimber/update/:number", (req, res) => {
 });
 
 // 削除
-app.get("/yoshinoya/delete/:number", (req, res) => {
-  menu.splice( req.params.number, 1 );
-  res.redirect('/yoshinoya');
+app.get("/japanclimber/delete/:number", (req, res) => {
+  climber_list.splice( req.params.number, 1 );
+  res.redirect('/japanclimber');
 });
 
 app.listen(8080, () => console.log("Example app listening on port 8080!"));
