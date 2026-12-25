@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>メニューの新規登録</title>
+</head>
+<body>
+  <h2>メニューの新規登録</h2>
+  <form action="/yoshinoya" method="POST">
+
+    <label for="name">メニュー名：</label>
+    <input type="text" name="name" id="name" required><br>
+
+    <label for="category">分類：</label>
+    <input type="text" name="category" id="category" required><br>
+
+    <label for="price">価格：</label>
+    <input type="number" name="price" id="price" required><br>
+
+    販売区分：
+    <input type="radio" name="limited" id="normal" value="通常" checked>
+    <label for="normal">通常</label>
+    <input type="radio" name="limited" id="limited" value="期間限定" >
+    <label for="limited">期間限定</label>
+    <br>
+
+    <input type="submit" value="登録">
+  </form>
+  <a href="/yoshinoya">メニュー一覧に戻る</a>
+</body>
+</html>

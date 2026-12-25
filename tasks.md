@@ -23,8 +23,8 @@
 ### 吉野家メニューシステム
 - [x] データ（menu）を作成する :computer:
 - [x] 一覧表示（/yoshinoya, yoshinoya.ejs） :computer:
-- [ ] 詳細表示（/yoshinoya/:number, yoshinoya_detail.ejs） :computer:
-- [ ] 新規登録（yoshinoya_new.html, post /yoshinoya） :computer:
+- [x] 詳細表示（/yoshinoya/:number, yoshinoya_detail.ejs） :computer:
+- [x] 新規登録（yoshinoya_new.html, post /yoshinoya） :computer:
 - [ ] 編集（yoshinoya_edit.ejs, post /yoshinoya/update/:number） :computer:
 - [ ] 削除（/yoshinoya/delete/:number） :computer:
 - [ ] 全機能の動作確認

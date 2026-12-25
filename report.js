@@ -31,8 +31,8 @@ app.get("/yoshinoya", (req, res) => {
 });
 
 // 新規登録フォーム
-app.get("/keiyo2/create", (req, res) => {
-  res.redirect('/public/keiyo2_new.html');
+app.get("/yoshinoya/create", (req, res) => {
+  res.redirect('/public/yoshinoya_new.html');
 });
 
 // 詳細
@@ -43,15 +43,14 @@ app.get("/yoshinoya/:number", (req, res) => {
 });
 
 // 新規登録の処理
-app.post("/keiyo2", (req, res) => {
-  const id = station2.length + 1;
-  const code = req.body.code;
+app.post("/yoshinoya", (req, res) => {
+  const id = menu.length + 1;
   const name = req.body.name;
-  const change = req.body.change;
-  const passengers = Number( req.body.passengers );
-  const distance = Number( req.body.distance );
-  station2.push( { id: id, code: code, name: name, change: change, passengers: passengers, distance: distance } );
-  res.render('keiyo2', { data: station2 });
+  const category = req.body.category;
+  const price = Number( req.body.price );
+  const limited = req.body.limited;
+  menu.push( { id: id, name: name, category: category, price: price, limited: limited} );
+  res.render('yoshinoya', { data: menu });
 });
 
 // 編集フォーム
