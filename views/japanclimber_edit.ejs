@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title><%= data.name %>の編集</title>                          
+</head>
+<body>
+  <h2><%= data.name %>の編集</h2>                                
+  <form action="/japanclimber/update/<%= id %>" method="POST">     
+
+    <label for="name">選手氏名：</label>
+    <input type="text" name="name" id="name" value="<%= data.name %>" required><br>              
+
+        性別：
+    <input type="radio" name="category" id="men" value="男子" <%= data.category == "男子" ? "checked" : "" %>>
+    <label for="men">男子</label>
+    <input type="radio" name="category" id="women" value="女子" <%= data.category == "女子" ? "checked" : "" %>>
+    <label for="women">女子</label>
+    <br>
+
+    種目：
+    <input type="radio" name="discipline" id="boulder" value="ボルダー" <%= data.discipline == "ボルダー" ? "checked" : "" %>>
+    <label for="boulder">ボルダー</label>
+    <input type="radio" name="discipline" id="lead" value="リード" <%= data.discipline == "リード" ? "checked" : "" %>>
+    <label for="lead">リード</label>
+    <input type="radio" name="discipline" id="speed" value="スピード" <%= data.discipline == "スピード" ? "checked" : "" %>>
+    <label for="speed">スピード</label>
+    <br>
+
+    <label for="hometown">出身地：</label>
+    <input type="text" name="hometown" id="hometown" value="<%= data.hometown %>" required><br>
+
+    <input type="submit" value="更新">                           
+  </form>
+  <a href="/japanclimber">選手氏名一覧に戻る</a>
+</body>
+</html>

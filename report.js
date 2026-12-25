@@ -126,20 +126,20 @@ app.post("/japanclimber", (req, res) => {
 });
 
 // 編集フォーム
-app.get("/yoshinoya/edit/:number", (req, res) => {
+app.get("/japanclimber/edit/:number", (req, res) => {
   const number = req.params.number;
-  const detail = menu[ number ];
-  res.render('yoshinoya_edit', { id: number, data: detail });
+  const detail = climber_list[ number ];
+  res.render('japanclimber_edit', { id: number, data: detail });
 });
 
 // 更新の処理
-app.post("/yoshinoya/update/:number", (req, res) => {
+app.post("/japanclimber/update/:number", (req, res) => {
   const number = req.params.number;
-  menu[number].name = req.body.name;
-  menu[number].category = req.body.category;
-  menu[number].price = Number( req.body.price );
-  menu[number].limited = req.body.limited;
-  res.redirect('/yoshinoya');
+  climber_list[number].name = req.body.name;
+  climber_list[number].category = req.body.category;
+  climber_list[number].discipline = req.body.discipline;
+  climber_list[number].hometown = req.body.hometown;
+  res.redirect('/japanclimber');
 });
 
 // 削除
