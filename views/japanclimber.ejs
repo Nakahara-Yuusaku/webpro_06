@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <title>スポーツクライミング日本代表</title>
+</head>
+<body>
+  <h2>スポーツクライミング日本代表の一覧</h2>
+  <table>
+    <tr><th>ID</th><th>名前</th><th>性別</th><th>種目</th><th>出身地</th></tr>
+    <% let number = 0 %>
+    <% for( let row of data ) { %>
+      <tr>
+        <td><%= row.id %></td>
+        <td><a href="/japanclimber/<%= number %>"><%= row.name %></a></td>
+        <td><%= row.category %></td>
+        <td><%= row.discipline %></td>
+        <td><%= row.hometown %></td>
+      </tr>
+      <% number += 1 %>
+    <% } %>
+  </table>
+  <a href="/japanclimber/create">追加</a>
+</body>
+</html>

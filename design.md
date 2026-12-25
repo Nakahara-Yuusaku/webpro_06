@@ -104,10 +104,8 @@ stateDiagram-v2
 | id | 数値 | 選手ID |
 | name | 文字列 | 選手名 |
 | category | 文字列 | 競技カテゴリ（男子，女子） |
-| discipline | 文字列 | 種目（ボルダー&リード，スピードなど） |
+| discipline | 文字列 | 種目（ボルダー, リード，スピードなど） |
 | hometown | 文字列 | 出身地 |
-| affiliation | 文字列 | 所属 |
-| achievement | 文字列 | 主な成績 |
 
 一覧には id・name・discipline を表示し，その他の項目は詳細で表示する．
 

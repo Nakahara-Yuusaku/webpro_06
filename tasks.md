@@ -30,8 +30,8 @@
 - [x] 全機能の動作確認
 - [x] GitHubに登録 
 ### スポーツクライミング日本代表システム
-- [ ] データ（climber_list）を作成する :computer:
-- [ ] 一覧表示（/japanclimber, japanclimber.ejs） :computer:
+- [x] データ（climber_list）を作成する :computer:
+- [x] 一覧表示（/japanclimber, japanclimber.ejs） :computer:
 - [ ] 詳細表示（/japanclimber/:number, japanclimber_detail.ejs） :computer:
 - [ ] 新規登録（japanclimber_new.html, post /japanclimber） :computer:
 - [ ] 編集（japanclimber_edit.ejs, post /japanclimber/update/:number） :computer:
