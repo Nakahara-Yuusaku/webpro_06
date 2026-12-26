@@ -49,31 +49,31 @@
 - [x] GitHubに登録
 
 ## 4. 管理者向け仕様書の作成
-- [ ] インストールから起動までの手順確認 :computer:
-- [ ] インストール方法 :writing_hand:
-- [ ] 起動方法 :writing_hand:
-- [ ] 起動できない場合 :writing_hand:
-- [ ] 終了方法 :writing_hand:
-- [ ] 分かっている不具合 :writing_hand:
+- [x] インストールから起動までの手順確認 :computer:
+- [x] インストール方法 :writing_hand:
+- [x] 起動方法 :writing_hand:
+- [x] 起動できない場合 :writing_hand:
+- [x] 終了方法 :writing_hand:
+- [x] 分かっている不具合 :writing_hand:
 
 ## 5. 利用者向け仕様書の作成
-- [ ] 代表システムの決定 :thinking:
-- [ ] 構成の検討 :thinking:
-- [ ] スクリーンショットの保存と整理 :computer:
-- [ ] 概要 :writing_hand:
-- [ ] 使用できる機能 :writing_hand:
-- [ ] 起動画面 :writing_hand:
-- [ ] 一覧表示 :writing_hand:
-- [ ] 詳細表示 :writing_hand:
-- [ ] データ追加 :writing_hand:
-- [ ] データ削除 :writing_hand:
-- [ ] データ編集 :writing_hand:
+- [x] 代表システムの決定 :thinking:
+- [x] 構成の検討 :thinking:
+- [x] スクリーンショットの保存と整理 :computer:
+- [x] 概要 :writing_hand:
+- [x] 使用できる機能 :writing_hand:
+- [x] 起動画面 :writing_hand:
+- [x] 一覧表示 :writing_hand:
+- [x] 詳細表示 :writing_hand:
+- [x] データ追加 :writing_hand:
+- [x] データ削除 :writing_hand:
+- [x] データ編集 :writing_hand:
 
 
 ## 6. 提出前の確認
-- [ ] リソース名とページ遷移を3つのシステムで統一したか :writing_hand:
-- [ ] 授業で説明していない技術を使ったなら、その概要と採用理由を書いたか :writing_hand:
-- [ ] レポートにGitHubのURLを書いたか :writing_hand:
-- [ ] JSファイルの先頭に"use strict";を付けたか :writing_hand:
+- [x] リソース名とページ遷移を3つのシステムで統一したか :writing_hand:
+- [x] 授業で説明していない技術を使ったなら、その概要と採用理由を書いたか :writing_hand:
+- [x] レポートにGitHubのURLを書いたか :writing_hand:
+- [x] JSファイルの先頭に"use strict";を付けたか :writing_hand:
 ## 7. 提出
 - [ ] 提出 :tada:
