@@ -190,26 +190,25 @@ app.post("/chibagym", (req, res) => {
 });
 
 // 編集フォーム
-app.get("/japanclimber/edit/:number", (req, res) => {
+app.get("/chibagym/edit/:number", (req, res) => {
   const number = req.params.number;
-  const detail = climber_list[ number ];
-  res.render('japanclimber_edit', { id: number, data: detail });
+  const detail = chibaclimbing_list[ number ];
+  res.render('chibagym_edit', { id: number, data: detail });
 });
 
 // 更新の処理
-app.post("/japanclimber/update/:number", (req, res) => {
+app.post("/chibagym/update/:number", (req, res) => {
   const number = req.params.number;
-  climber_list[number].name = req.body.name;
-  climber_list[number].category = req.body.category;
-  climber_list[number].discipline = req.body.discipline;
-  climber_list[number].hometown = req.body.hometown;
-  res.redirect('/japanclimber');
+  chibaclimbing_list[number].name = req.body.name;
+  chibaclimbing_list[number].city = req.body.city;
+  chibaclimbing_list[number].type = req.body.type;
+  res.redirect('/chibagym');
 });
 
 // 削除
-app.get("/japanclimber/delete/:number", (req, res) => {
-  climber_list.splice( req.params.number, 1 );
-  res.redirect('/japanclimber');
+app.get("/chibagym/delete/:number", (req, res) => {
+  chibaclimbing_list.splice( req.params.number, 1 );
+  res.redirect('/chibagym');
 });
 
 app.listen(8080, () => console.log("Example app listening on port 8080!"));
