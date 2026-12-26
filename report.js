@@ -148,4 +148,69 @@ app.get("/japanclimber/delete/:number", (req, res) => {
   res.redirect('/japanclimber');
 });
 
+//千葉県のクライミングジムシステム
+
+let chibaclimbing_list = [
+    { id:1, name:"クライミングジム飛鳥", city:"千葉市美浜区", type:"ボルダー" },
+    { id:2, name:"ボルダリングジムましら", city:"旭市",  type:"ボルダー" },
+    { id:3, name:"olioliクライミングジム", city:"一宮町", type:"ボルダー" },
+    { id:4, name:"BEAKS", city:"千葉市中央区", type:"ボルダー" }, 
+    { id:5, name:"Dボルダリングプラス海浜幕張", city:"千葉市美浜区", type:"両方" },
+    { id:6, name:"Dボルダリング津田沼", city:"船橋市", type:"ボルダー" },
+    { id:7, name:"Dボルダリングプラス蘇我", city:"千葉市中央区", type:"ボルダー" },
+    { id:8, name:"Dボルダリングプラス船橋", city:"船橋市", type:"ボルダー" },
+    { id:9, name:"Dボルダリングプラス八千代", city:"八千代市", type:"ボルダー" },
+];
+
+// 一覧
+app.get("/chibagym", (req, res) => {
+  res.render('chibagym', { data: chibaclimbing_list });
+});
+
+// 新規登録フォーム
+app.get("/chibagym/create", (req, res) => {
+  res.redirect('/public/chibagym_new.html');
+});
+
+// 詳細
+app.get("/japanclimber/:number", (req, res) => {
+  const number = req.params.number;
+  const detail = climber_list[ number ];
+  res.render('japanclimber_detail', { id: number, data: detail });
+});
+
+// 新規登録の処理
+app.post("/japanclimber", (req, res) => {
+  const id = climber_list.length + 1;
+  const name = req.body.name;
+  const category = req.body.category;
+  const  discipline = req.body.discipline;
+  const hometown = req.body.hometown;
+  climber_list.push( { id: id, name: name, category: category, discipline: discipline, hometown: hometown} );
+  res.render('japanclimber', { data: climber_list });
+});
+
+// 編集フォーム
+app.get("/japanclimber/edit/:number", (req, res) => {
+  const number = req.params.number;
+  const detail = climber_list[ number ];
+  res.render('japanclimber_edit', { id: number, data: detail });
+});
+
+// 更新の処理
+app.post("/japanclimber/update/:number", (req, res) => {
+  const number = req.params.number;
+  climber_list[number].name = req.body.name;
+  climber_list[number].category = req.body.category;
+  climber_list[number].discipline = req.body.discipline;
+  climber_list[number].hometown = req.body.hometown;
+  res.redirect('/japanclimber');
+});
+
+// 削除
+app.get("/japanclimber/delete/:number", (req, res) => {
+  climber_list.splice( req.params.number, 1 );
+  res.redirect('/japanclimber');
+});
+
 app.listen(8080, () => console.log("Example app listening on port 8080!"));
