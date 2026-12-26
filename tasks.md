@@ -39,9 +39,9 @@
 - [x] 全機能の動作確認
 - [x] GitHubに登録 
 ### 千葉県のクライミングジムシステム
-- [ ] データ（chibaclimbing_list）を作成する :computer:
-- [ ] 一覧表示（/chibagym, chibagym.ejs） :computer:
-- [ ] 詳細表示（/chibagym/:number, chibagym_detail.ejs） :computer:
+- [x] データ（chibaclimbing_list）を作成する :computer:
+- [x] 一覧表示（/chibagym, chibagym.ejs） :computer:
+- [x] 詳細表示（/chibagym/:number, chibagym_detail.ejs） :computer:
 - [ ] 新規登録（chibagym_new.html, post /chibagym） :computer:
 - [ ] 編集（chibagym_edit.ejs, post /chibagym/update/:number） :computer:
 - [ ] 削除（/chibagym/delete/:number） :computer:

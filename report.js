@@ -173,21 +173,20 @@ app.get("/chibagym/create", (req, res) => {
 });
 
 // 詳細
-app.get("/japanclimber/:number", (req, res) => {
+app.get("/chibagym/:number", (req, res) => {
   const number = req.params.number;
-  const detail = climber_list[ number ];
-  res.render('japanclimber_detail', { id: number, data: detail });
+  const detail = chibaclimbing_list[ number ];
+  res.render('chibagym_detail', { id: number, data: detail });
 });
 
 // 新規登録の処理
-app.post("/japanclimber", (req, res) => {
-  const id = climber_list.length + 1;
+app.post("/chibagym", (req, res) => {
+  const id = chibaclimbing_list.length + 1;
   const name = req.body.name;
-  const category = req.body.category;
-  const  discipline = req.body.discipline;
-  const hometown = req.body.hometown;
-  climber_list.push( { id: id, name: name, category: category, discipline: discipline, hometown: hometown} );
-  res.render('japanclimber', { data: climber_list });
+  const city = req.body.city;
+  const  type = req.body.type;
+  chibaclimbing_list.push( { id: id, name: name, city: city, type: type, } );
+  res.render('chibagym', { data: chibaclimbing_list });
 });
 
 // 編集フォーム
