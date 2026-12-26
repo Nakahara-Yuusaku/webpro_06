@@ -42,7 +42,7 @@
 - [x] データ（chibaclimbing_list）を作成する :computer:
 - [x] 一覧表示（/chibagym, chibagym.ejs） :computer:
 - [x] 詳細表示（/chibagym/:number, chibagym_detail.ejs） :computer:
-- [ ] 新規登録（chibagym_new.html, post /chibagym） :computer:
+- [x] 新規登録（chibagym_new.html, post /chibagym） :computer:
 - [ ] 編集（chibagym_edit.ejs, post /chibagym/update/:number） :computer:
 - [ ] 削除（/chibagym/delete/:number） :computer:
 - [ ] 全機能の動作確認

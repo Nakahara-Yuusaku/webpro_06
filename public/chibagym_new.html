@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>千葉県のクライミングジムの新規登録</title>
+</head>
+<body>
+  <h2>千葉県のクライミングジムの新規登録</h2>
+  <form action="/chibagym" method="POST">
+
+    <label for="name">ジム名：</label>
+    <input type="text" name="name" id="name" required><br>
+
+    <label for="city">所在地：</label>
+    <input type="text" name="city" id="city" required><br>
+
+    壁の種類:
+    <input type="radio" name="type" id="boulder" value="ボルダー" checked>
+    <label for="boulder">ボルダー</label>
+    <input type="radio" name="type" id="lead" value="リード" >
+    <label for="lead">リード</label>
+    <input type="radio" name="type" id="both" value="両方" >
+    <label for="both">両方</label>
+    <br>
+
+    
+    <input type="submit" value="登録">
+  </form>
+  <a href="/chibagym">千葉県のクライミングジム一覧に戻る</a>
+</body>
+</html>
